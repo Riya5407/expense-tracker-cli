@@ -1,0 +1,22 @@
+[
+    {
+        "amount": 1000.0,
+        "category": "shopping",
+        "date": "2026-03-29"
+    },
+    {
+        "amount": 200.0,
+        "category": "transport",
+        "date": "2026-03-29"
+    },
+    {
+        "amount": 30.0,
+        "category": "Food",
+        "date": "2026-03-29"
+    },
+    {
+        "amount": 100.0,
+        "category": "food",
+        "date": "2026-03-29"
+    }
+]
